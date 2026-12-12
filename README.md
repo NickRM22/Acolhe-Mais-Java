@@ -4,6 +4,8 @@
 Global Solution 2026/2 – CitizenTech
 Disciplina: Domain Driven Design Using Java
 
+🏆 **Projeto vencedor da Global Solution 2026 da FIAP.**
+
 O Acolhe+ orienta o cidadão sobre onde buscar atendimento no SUS. Nos casos de baixa gravidade, oferece uma consulta na UBS, aproveitando os horários que seriam perdidos por falta. Esta API REST concentra o cadastro e o agendamento da solução. Ela trabalha com quatro entidades do domínio:
 
 - **Unidade:** UBS ou UPA;
